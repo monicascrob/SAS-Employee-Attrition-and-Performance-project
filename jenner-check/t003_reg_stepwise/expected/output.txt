@@ -1,0 +1,73 @@
+All employee variables are analyzed for relationship(s) with attrition              15:08 Sunday, December 6, 2026     1
+This multivariate analysis between employee variables and attrition (dependent variable is the variable to model)
+What company survey drivers impact attrition for each employee?
+
+The REG Procedure
+                                                     Model: MODEL1                                                      
+                                        Dependent Variable: Attrition_Indicator                                         
+
+Number of Observations Read        90
+Number of Observations Used        90
+
+Stepwise Selection: Step 1
+Variable OverTime_Indicator Entered: R-Square = 0.0478 and C(p) = -3.1756
+
+
+                      Analysis of Variance                       
+
+                            Sum of     Mean
+Source                 DF   Squares    Square   F Value    Pr > F
+---------------  --------  --------  --------  --------  --------
+Model                   1   0.93889   0.93889      4.41    0.0385
+Error                  88  18.71667   0.21269                    
+Corrected Total        89  19.65556                              
+
+Variable            Parameter Estimate  Standard Error  Type II SS   F Value    Pr > F
+------------------  ------------------  --------------  ----------  --------  --------
+Intercept                      0.25000         0.05954     3.75000     17.63    <.0001
+OverTime_Indicator             0.21667         0.10312     0.93889      4.41    0.0385
+
+Bounds on condition number: 1, 1
+
+
+All variables left in the model are significant at the 0.0500 level.
+
+
+No other variable met the 0.0500 significance level for entry into the model.
+
+
+                                                Summary of Stepwise Selection                                                 
+
+    Step  Variable Entered    Variable Removed  Number Vars In  Partial R-Square  Model R-Square      C(p)   F Value    Pr > F
+--------  ------------------  ----------------  --------------  ----------------  --------------  --------  --------  --------
+       1  OverTime_Indicator                                 1            0.0478          0.0478   -3.1756      4.41    0.0385
+
+
+                                                                                    15:08 Sunday, December 6, 2026     2
+ 
+How accurate is the model with actual attrition results?
+
+The FREQ Procedure
+
+Table of Attrition by Modeled_Attrition
+
+Attrition     Modeled_Attrition
+
+Frequency|
+Percent  |
+Row Pct  |
+Col Pct  |No      |Yes     |  Total
+---------+--------+--------+
+No       |     45 |     16 |     61
+         |  50.00 |  17.78 |  67.78
+         |  73.77 |  26.23 |
+         |  75.00 |  53.33 |
+---------+--------+--------+
+Yes      |     15 |     14 |     29
+         |  16.67 |  15.56 |  32.22
+         |  51.72 |  48.28 |
+         |  25.00 |  46.67 |
+---------+--------+--------+
+Total          60       30       90
+            66.67    33.33   100.00
+

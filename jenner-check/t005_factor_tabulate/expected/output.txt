@@ -1,0 +1,256 @@
+Employee clusters (grouping of employees) based on attrition                        15:09 Sunday, December 6, 2026     1
+This cluster analysis is used to cluster employess into actionable groups for HR programs
+Are there like-employee groups that are at a higher risk for attrition and could be addressed holistically versus individually?
+
+
+The FASTCLUS Procedure
+                                    Replace=FULL  Radius=0  Maxclusters=4  Maxiter=1                                    
+
+                                                     Initial Seeds                                                      
+
+Cluster    Attrition_Indicator JobSatisfaction RelationshipSatisfaction EnvironmentSatisfaction Research_Development          Sales Non_Travel_Indicator Human_Resources Married_Indicator   AnnualIncome DistanceFromHome      Education Male_Indicator NumCompaniesWorked PercentSalaryHike OverTime_Indicator PerformanceRating StockOptionLevel TotalWorkingYears TrainingTimesLastYear WorkLifeBalance YearsAtCompany YearsInCurrentRole YearsSinceLastPromotion YearsWithCurrManager
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+1              1.00000000     1.00000000     3.00000000     2.00000000     0.00000000     0.00000000     0.00000000     1.00000000     0.00000000 28128.00000000    14.00000000     4.00000000     1.00000000     3.00000000    22.00000000     0.00000000     3.00000000     2.00000000     0.00000000     2.00000000     3.00000000     0.00000000     0.00000000     0.00000000     0.00000000
+2              0.00000000     2.00000000     2.00000000     2.00000000     0.00000000     0.00000000     0.00000000     1.00000000     1.00000000 84444.00000000    13.00000000     5.00000000     1.00000000     7.00000000    23.00000000     1.00000000     3.00000000     2.00000000    11.00000000     4.00000000     1.00000000    11.00000000     3.00000000     3.00000000     3.00000000
+3              0.00000000     3.00000000     2.00000000     4.00000000     0.00000000     0.00000000     1.00000000     1.00000000     0.00000000 202488.00000000    21.00000000     3.00000000     0.00000000     2.00000000    17.00000000     1.00000000     4.00000000     0.00000000    36.00000000     6.00000000     3.00000000    14.00000000    11.00000000     7.00000000     4.00000000
+4              0.00000000     2.00000000     3.00000000     4.00000000     0.00000000     0.00000000     0.00000000     1.00000000     0.00000000 142632.00000000     3.00000000     2.00000000     0.00000000     5.00000000    13.00000000     1.00000000     3.00000000     2.00000000    27.00000000     1.00000000     1.00000000    18.00000000     6.00000000     6.00000000     3.00000000
+
+Criterion Based on Final Seeds = 2598.6648
+
+                                                    Cluster Summary                                                     
+
+Cluster  Frequency     RMS Std  Maximum Distance   Nearest   Centroid
+                     Deviation         from Seed   Cluster   Distance
+---------------------------------------------------------------------
+1               24   2090.2951        19712.2113         2 42713.0017
+2               33   2677.5329        24806.5286         1 42713.0017
+3               13   2510.5929        21300.0067         4 42836.9553
+4               20   2417.4303        26740.8013         3 42836.9553
+
+                                                Statistics for Variables                                                
+
+Variable        Total STD   Within STD    R-Squared  RSQ/(1-RSQ)
+----------------------------------------------------------------
+Attrition_Indicator      0.46995      0.47767     0.001694     0.001697
+JobSatisfaction      1.02655      1.02735     0.032198     0.033269
+RelationshipSatisfaction      1.08076      1.08301     0.029671     0.030578
+EnvironmentSatisfaction      1.00616      1.01378     0.019024     0.019393
+Research_Development      0.47405      0.47864     0.014881     0.015105
+Sales             0.48136      0.48810     0.006458     0.006500
+Non_Travel_Indicator      0.41038      0.41509     0.011420     0.011552
+Human_Resources      0.46554      0.46957     0.016920     0.017211
+Married_Indicator      0.48136      0.48630     0.013774     0.013966
+AnnualIncome  46646.39366  12254.33301     0.933311    13.995065
+DistanceFromHome      8.30162      8.32270     0.028793     0.029646
+Education         1.47978      1.48281     0.029751     0.030663
+Male_Indicator      0.50230      0.49993     0.042805     0.044719
+NumCompaniesWorked      2.58479      2.59110     0.028984     0.029849
+PercentSalaryHike      4.33292      4.38607     0.009855     0.009953
+OverTime_Indicator      0.47405      0.47700     0.021643     0.022122
+PerformanceRating      0.47405      0.46050     0.088150     0.096671
+StockOptionLevel      1.09727      1.06040     0.097551     0.108096
+TotalWorkingYears     10.78204      3.40275     0.903757     9.390417
+TrainingTimesLastYear      2.11602      2.13373     0.017464     0.017775
+WorkLifeBalance      1.12408      1.12640     0.029715     0.030625
+YearsAtCompany      5.80219      4.55364     0.404828     0.680186
+YearsInCurrentRole      3.58665      3.28140     0.191186     0.236379
+YearsSinceLastPromotion      2.76377      2.46497     0.231353     0.300987
+YearsWithCurrManager      4.28475      3.85282     0.218702     0.279921
+OVER-ALL       9329.27937   2450.86802     0.933311    13.995049
+
+Pseudo F Statistic = 401.19
+Approximate Expected Over-All R-Squared = 0.94293
+Cubic Clustering Criterion = -1.120
+WARNING: The two values above are invalid for correlated variables.
+
+                                                     Cluster Means                                                      
+
+Cluster    Attrition_Indicator JobSatisfaction RelationshipSatisfaction EnvironmentSatisfaction Research_Development          Sales Non_Travel_Indicator Human_Resources Married_Indicator   AnnualIncome DistanceFromHome      Education Male_Indicator NumCompaniesWorked PercentSalaryHike OverTime_Indicator PerformanceRating StockOptionLevel TotalWorkingYears TrainingTimesLastYear WorkLifeBalance YearsAtCompany YearsInCurrentRole YearsSinceLastPromotion YearsWithCurrManager
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+1              0.33333333     2.37500000     2.58333333     2.33333333     0.29166667     0.33333333     0.16666667     0.37500000     0.29166667 46831.00000000    15.00000000     2.66666667     0.62500000     4.75000000    17.83333333     0.25000000     3.20833333     1.29166667     1.87500000     3.12500000     2.29166667     1.62500000     0.95833333     1.04166667     0.58333333
+2              0.30303030     2.63636364     2.72727273     2.33333333     0.36363636     0.39393939     0.21212121     0.24242424     0.42424242 89544.00000000    13.69696970     3.21212121     0.48484848     4.42424242    17.51515152     0.36363636     3.36363636     1.36363636    10.63636364     3.48484848     2.36363636     8.30303030     3.66666667     2.90909091     3.78787879
+3              0.30769231     2.23076923     2.15384615     2.69230769     0.23076923     0.38461538     0.30769231     0.38461538     0.30769231 179638.15384615    16.38461538     2.84615385     0.38461538     3.61538462    16.76923077     0.46153846     3.15384615     0.76923077    31.76923077     3.07692308     2.69230769    10.92307692     5.69230769     5.23076923     4.76923077
+4              0.35000000     2.20000000     2.60000000     2.55000000     0.40000000     0.30000000     0.20000000     0.30000000     0.35000000 136801.20000000    12.05000000     2.65000000     0.35000000     3.75000000    18.15000000     0.30000000     3.55000000     1.90000000    22.20000000     2.75000000     2.75000000    10.75000000     3.95000000     3.35000000     6.05000000
+
+                                              Cluster Standard Deviations                                               
+
+Cluster    Attrition_Indicator JobSatisfaction RelationshipSatisfaction EnvironmentSatisfaction Research_Development          Sales Non_Travel_Indicator Human_Resources Married_Indicator   AnnualIncome DistanceFromHome      Education Male_Indicator NumCompaniesWorked PercentSalaryHike OverTime_Indicator PerformanceRating StockOptionLevel TotalWorkingYears TrainingTimesLastYear WorkLifeBalance YearsAtCompany YearsInCurrentRole YearsSinceLastPromotion YearsWithCurrManager
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+1             0.481543412    1.134920032    1.100065874    1.007220310    0.464305621    0.481543412    0.380693494    0.494535355    0.464305621 10451.470110863    7.734732507    1.578845662    0.494535355    2.658047665    4.429806814    0.442325868    0.414851117    1.082636342    2.212857684    2.091650066    1.160178647    2.060234263    1.398109490    1.899179838    0.974307632
+2             0.466693722    0.929320377    1.008486715    1.080123450    0.488504210    0.496197663    0.415148750    0.435194140    0.501890366 13387.656889837    9.302166577    1.473888898    0.507519219    2.525251263    4.854902240    0.488504210    0.488504210    1.194209514    3.471474667    2.093460235    1.245446251    4.653525871    3.628590176    2.541697715    3.871026800
+3             0.480384461    1.091928428    0.987096234    1.031553471    0.438529010    0.506369684    0.480384461    0.506369684    0.480384461 12552.957751370    6.702467973    1.463224399    0.506369684    2.501281723    3.467800604    0.518874522    0.375533808    0.725011052    3.982332779    2.177978362    0.947330933    4.536179348    4.553105449    3.295295792    4.901595763
+4             0.489360485    1.005249380    1.231174023    0.887041208    0.502624690    0.470162346    0.410391341    0.470162346    0.489360485 12087.143311452    8.185192021    1.386969434    0.489360485    2.672964056    4.003616786    0.470162346    0.510417786    0.967906042    4.020997520    2.221308292    0.966545667    6.264982043    3.332061161    2.323223713    5.062504061
+
+
+Employee common factors                                                             15:09 Sunday, December 6, 2026     2
+Factor analysis to create common themes among employess to create an actionable program
+What are the common themes across the employee base that could be used to form a program for employees that would resonate with them?
+
+
+The FACTOR Procedure
+
+Initial Factor Method: Principal Components
+
+4 factors will be retained by the NFACTOR criterion.
+
+Eigenvalues of the Correlation Matrix: Total = 30.00000000 Average = 1.00000000
+             Eigenvalue   Difference   Proportion   Cumulative
+  Factor 1       6.1931       4.1932       0.2064       0.2064
+  Factor 2       1.9999       0.1374       0.0667       0.2731
+  Factor 3       1.8625       0.1412       0.0621       0.3352
+  Factor 4       1.7213       0.0827       0.0574       0.3926
+  Factor 5       1.6386       0.0900       0.0546       0.4472
+  Factor 6       1.5486       0.1266       0.0516       0.4988
+  Factor 7       1.4220       0.0751       0.0474       0.5462
+  Factor 8       1.3469       0.0731       0.0449       0.5911
+  Factor 9       1.2738       0.1051       0.0425       0.6336
+ Factor 10       1.1687       0.0519       0.0390       0.6725
+ Factor 11       1.1168       0.1148       0.0372       0.7097
+ Factor 12       1.0020       0.0472       0.0334       0.7431
+ Factor 13       0.9548       0.0598       0.0318       0.7750
+ Factor 14       0.8950       0.0762       0.0298       0.8048
+ Factor 15       0.8188       0.0446       0.0273       0.8321
+ Factor 16       0.7742       0.1109       0.0258       0.8579
+ Factor 17       0.6633       0.0186       0.0221       0.8800
+ Factor 18       0.6448       0.0132       0.0215       0.9015
+ Factor 19       0.6316       0.1481       0.0211       0.9226
+ Factor 20       0.4835       0.0388       0.0161       0.9387
+ Factor 21       0.4446       0.0165       0.0148       0.9535
+ Factor 22       0.4281       0.0902       0.0143       0.9678
+ Factor 23       0.3379       0.1071       0.0113       0.9790
+ Factor 24       0.2308       0.0411       0.0077       0.9867
+ Factor 25       0.1897       0.0526       0.0063       0.9930
+ Factor 26       0.1371       0.0771       0.0046       0.9976
+ Factor 27       0.0600       0.0482       0.0020       0.9996
+ Factor 28       0.0118       0.0118       0.0004       1.0000
+ Factor 29       0.0000       0.0000       0.0000       1.0000
+ Factor 30      -0.0000                   -0.0000       1.0000
+
+Factor Pattern
+                            Factor1    Factor2    Factor3    Factor4
+Age                         0.91586   -0.13533   -0.01573    0.07450
+DistanceFromHome           -0.00891    0.40098    0.01567   -0.20404
+Education                  -0.09151   -0.08560    0.28834   -0.06876
+EnvironmentSatisfaction     0.09440   -0.42443   -0.40808    0.13313
+JobInvolvement             -0.24098    0.08249    0.22127    0.05651
+JobLevel                   -0.11604    0.37751    0.07545   -0.14184
+JobSatisfaction            -0.08381   -0.36527   -0.05906    0.01260
+MonthlyIncome               0.94395   -0.12393    0.01471    0.02587
+NumCompaniesWorked         -0.22996   -0.22156    0.13523    0.13723
+PercentSalaryHike          -0.04401    0.07616    0.03886    0.06262
+PerformanceRating           0.05061   -0.22555   -0.06330    0.40289
+RelationshipSatisfaction   -0.13549   -0.15778    0.18058    0.42388
+StockOptionLevel            0.00421    0.21259    0.29772    0.29687
+TotalWorkingYears           0.94568   -0.12439   -0.00661    0.04651
+TrainingTimesLastYear      -0.12415   -0.11609   -0.17777   -0.04274
+WorkLifeBalance             0.14886    0.09767    0.07571   -0.18112
+YearsAtCompany              0.78267    0.11236    0.12443   -0.07728
+YearsInCurrentRole          0.58218    0.32138    0.04918   -0.27797
+YearsSinceLastPromotion     0.58022    0.17582    0.05544   -0.03250
+YearsWithCurrManager        0.57523    0.18223    0.23781   -0.18281
+Attrition_Indicator        -0.00584    0.33505   -0.04877    0.08483
+Married_Indicator          -0.01333   -0.07827   -0.27564    0.52063
+Non_Travel_Indicator        0.18802    0.33941   -0.39627    0.02789
+Research_Development       -0.05158    0.07863    0.72712    0.41879
+Sales                      -0.05850   -0.54086   -0.10102   -0.60238
+Human_Resources             0.11301    0.47918   -0.63596    0.19642
+Male_Indicator             -0.24989    0.24738    0.20958   -0.14469
+OverTime_Indicator          0.17284    0.26277   -0.23064    0.34719
+AnnualIncome                0.94395   -0.12393    0.01471    0.02587
+Employee_Cluster            0.83838   -0.18264    0.13385    0.14880
+
+Variance Explained by Each Factor
+    Factor1    Factor2    Factor3    Factor4
+  6.1931007  1.9998974  1.8624590  1.7213005
+
+Final Communality Estimates: Total = 11.776758
+Age                          0.8629
+DistanceFromHome             0.2027
+Education                    0.1036
+EnvironmentSatisfaction      0.3733
+JobInvolvement               0.1170
+JobLevel                     0.1818
+JobSatisfaction              0.1441
+MonthlyIncome                0.9073
+NumCompaniesWorked           0.1391
+PercentSalaryHike            0.0132
+PerformanceRating            0.2198
+RelationshipSatisfaction     0.2555
+StockOptionLevel             0.2220
+TotalWorkingYears            0.9120
+TrainingTimesLastYear        0.0623
+WorkLifeBalance              0.0702
+YearsAtCompany               0.6466
+YearsInCurrentRole           0.5219
+YearsSinceLastPromotion      0.3717
+YearsWithCurrManager         0.4541
+Attrition_Indicator          0.1219
+Married_Indicator            0.3533
+Non_Travel_Indicator         0.3084
+Research_Development         0.7129
+Sales                        0.6690
+Human_Resources              0.6854
+Male_Indicator               0.1885
+OverTime_Indicator           0.2727
+AnnualIncome                 0.9073
+Employee_Cluster             0.7763
+
+Scoring Coefficients Estimated by Regression
+
+Standardized Scoring Coefficients
+                            Factor1    Factor2    Factor3    Factor4
+Age                         0.14788   -0.06767   -0.00845    0.04328
+DistanceFromHome           -0.00144    0.20050    0.00841   -0.11854
+Education                  -0.01478   -0.04280    0.15481   -0.03995
+EnvironmentSatisfaction     0.01524   -0.21223   -0.21911    0.07734
+JobInvolvement             -0.03891    0.04125    0.11881    0.03283
+JobLevel                   -0.01874    0.18877    0.04051   -0.08240
+JobSatisfaction            -0.01353   -0.18264   -0.03171    0.00732
+MonthlyIncome               0.15242   -0.06197    0.00790    0.01503
+NumCompaniesWorked         -0.03713   -0.11079    0.07261    0.07972
+PercentSalaryHike          -0.00711    0.03808    0.02086    0.03638
+PerformanceRating           0.00817   -0.11278   -0.03399    0.23406
+RelationshipSatisfaction   -0.02188   -0.07889    0.09696    0.24625
+StockOptionLevel            0.00068    0.10630    0.15985    0.17247
+TotalWorkingYears           0.15270   -0.06220   -0.00355    0.02702
+TrainingTimesLastYear      -0.02005   -0.05805   -0.09545   -0.02483
+WorkLifeBalance             0.02404    0.04884    0.04065   -0.10522
+YearsAtCompany              0.12638    0.05618    0.06681   -0.04489
+YearsInCurrentRole          0.09400    0.16070    0.02641   -0.16149
+YearsSinceLastPromotion     0.09369    0.08792    0.02977   -0.01888
+YearsWithCurrManager        0.09288    0.09112    0.12769   -0.10620
+Attrition_Indicator        -0.00094    0.16753   -0.02619    0.04928
+Married_Indicator          -0.00215   -0.03914   -0.14800    0.30246
+Non_Travel_Indicator        0.03036    0.16971   -0.21277    0.01620
+Research_Development       -0.00833    0.03932    0.39041    0.24330
+Sales                      -0.00945   -0.27044   -0.05424   -0.34996
+Human_Resources             0.01825    0.23960   -0.34146    0.11411
+Male_Indicator             -0.04035    0.12370    0.11253   -0.08406
+OverTime_Indicator          0.02791    0.13139   -0.12383    0.20170
+AnnualIncome                0.15242   -0.06197    0.00790    0.01503
+Employee_Cluster            0.13537   -0.09132    0.07187    0.08644
+
+Employee common factors                                                             15:09 Sunday, December 6, 2026     3
+Factor analysis to create common themes among employess to create an actionable program
+Select the top 4 Factor / themes by Employee Cluster to help develop an HR retention program, that likely influences whether an employee stays or leaves
+
+----------------------------------------------------------------------------------------------------------------------
+|                            |                                        Factor                                         |
+|                            |---------------------------------------------------------------------------------------|
+|                            |      Factor 1       |      Factor 2       |      Factor 3       |      Factor 4       |
+|                            |---------------------+---------------------+---------------------+---------------------|
+|                            | Attrition_Indicator | Attrition_Indicator | Attrition_Indicator | Attrition_Indicator |
+|                            |---------------------+---------------------+---------------------+---------------------|
+|                            |        Mean         |        Mean         |        Mean         |        Mean         |
+|----------------------------+---------------------+---------------------+---------------------+---------------------|
+|Employee_Cluster            |                     |                     |                     |                     |
+|----------------------------|                     |                     |                     |                     |
+|1                           |                    .|               0.3846|               0.3333|               0.2000|
+|----------------------------+---------------------+---------------------+---------------------+---------------------|
+|2                           |               0.3333|               0.4286|               0.2500|               0.2727|
+|----------------------------+---------------------+---------------------+---------------------+---------------------|
+|3                           |               0.3333|                    .|                    .|               0.0000|
+|----------------------------+---------------------+---------------------+---------------------+---------------------|
+|4                           |               0.2222|               0.5000|               0.2500|               0.6000|
+----------------------------------------------------------------------------------------------------------------------
+

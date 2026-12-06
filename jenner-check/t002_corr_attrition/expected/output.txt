@@ -1,0 +1,117 @@
+Employee job satisfaction correlation with attrition                                15:08 Sunday, December 6, 2026     1
+Correlation analysis between attrition and job satisfaction
+
+The CORR Procedure
+
+3  With Variables:  JobSatisfaction RelationshipSatisfaction EnvironmentSatisfaction
+1       Variables:  Attrition_Indicator
+
+
+                                      Simple Statistics
+
+Variable                         N        Mean     Std Dev         Sum     Minimum     Maximum
+
+JobSatisfaction                 90     2.41111     1.02655   217.00000     1.00000     4.00000
+RelationshipSatisfaction        90     2.57778     1.08076   232.00000     1.00000     4.00000
+EnvironmentSatisfaction         90     2.43333     1.00616   219.00000     1.00000     4.00000
+Attrition_Indicator             90     0.32222     0.46995    29.00000     0.00000     1.00000
+
+
+  Pearson Correlation Coefficients, N = 90
+         Prob > |r| under H0: Rho=0
+
+                          Attrition_Indicator
+
+JobSatisfaction                      -0.09135
+                                       0.3918
+
+RelationshipSatisfaction             -0.08308
+                                       0.4363
+
+EnvironmentSatisfaction              -0.15604
+                                       0.1419
+
+All employee survey respinses and their relationship(s) with attrition              15:08 Sunday, December 6, 2026     2
+Correlation analysis between all employee survey responses and attrition
+
+The CORR Procedure
+
+  Pearson Correlation Coefficients, N = 90
+         Prob > |r| under H0: Rho=0
+
+                          Attrition_Indicator
+
+JobSatisfaction                      -0.09135
+                                       0.3918
+
+RelationshipSatisfaction             -0.08308
+                                       0.4363
+
+EnvironmentSatisfaction              -0.15604
+                                       0.1419
+
+Research_Development                 -0.03362
+                                       0.7531
+
+Sales                                -0.06512
+                                       0.5420
+
+Non_Travel_Indicator                  0.05114
+                                       0.6322
+
+Human_Resources                       0.10157
+                                       0.3408
+
+Married_Indicator                    -0.01545
+                                       0.8851
+
+AnnualIncome                         -0.02783
+                                       0.7946
+
+DistanceFromHome                     -0.00845
+                                       0.9370
+
+Education                             0.03590
+                                       0.7369
+
+Male_Indicator                       -0.04072
+                                       0.7031
+
+NumCompaniesWorked                   -0.03782
+                                       0.7234
+
+PercentSalaryHike                     0.00349
+                                       0.9739
+
+OverTime_Indicator                    0.21856
+                                       0.0385
+
+PerformanceRating                    -0.03362
+                                       0.7531
+
+StockOptionLevel                      0.04455
+                                       0.6767
+
+TotalWorkingYears                     0.00057
+                                       0.9958
+
+TrainingTimesLastYear                -0.06591
+                                       0.5371
+
+WorkLifeBalance                       0.00307
+                                       0.9771
+
+YearsAtCompany                        0.02106
+                                       0.8438
+
+YearsInCurrentRole                   -0.05800
+                                       0.5872
+
+YearsSinceLastPromotion               0.08228
+                                       0.4407
+
+YearsWithCurrManager                 -0.00980
+                                       0.9270
+
+Age                                  -0.08460
+                                       0.4279
