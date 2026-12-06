@@ -1,0 +1,17 @@
+{
+  "_captured_at": "2026-12-06T15:09:22.408157Z",
+  "_captured_run_id": "r_4113adeb9da743d595ab992620451f4e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.IBM_HR_ANALYTICS has 90 observations and 35 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_gchart_job_satisfaction",
+  "source_file": "SAS Studio IBM Employee Attrition and Performance.sas",
+  "source_blob_sha": "39bd470a1f62d759d266c445f2a7b82655dfe0df",
+  "source_commit": "bb7e37947d7a5f49ab29d53860ada512b491f5bb",
+  "notes": "PROC GCHART bar charts of mean job satisfaction by department, education field and travel frequency; the xlsx import is replaced by a 90-row made-up stand-in table with the same columns."
+}
